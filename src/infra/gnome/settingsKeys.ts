@@ -6,5 +6,6 @@ export const SettingsKey = {
   BORDER_WIDTH: "border-width",
   BORDER_RADIUS: "border-radius",
   BORDER_COLOR: "border-color",
+  BORDER_COLOR_FROM_WALLPAPER: "border-color-from-wallpaper",
 } as const;
 export type SettingsKey = (typeof SettingsKey)[keyof typeof SettingsKey];

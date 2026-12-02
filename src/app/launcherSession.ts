@@ -9,6 +9,7 @@ import type { Translate } from "@i18n/translate";
 import { DuckDuckGoClient } from "@infra/gnome/duckDuckGoClient";
 import { GioDirectoryReader } from "@infra/gnome/gioDirectoryReader";
 import { GnomeCalculatorConverter } from "@infra/gnome/gnomeCalculatorConverter";
+import { currentMonitorWallpaperColor } from "@infra/gnome/hyprPaperColors";
 import { SettingsKey } from "@infra/gnome/settingsKeys";
 import { ShellAppCatalog } from "@infra/gnome/shellAppCatalog";
 import { ShellCommandRunner } from "@infra/gnome/shellCommandRunner";
@@ -39,7 +40,10 @@ export class LauncherSession {
     this.overlay = new LauncherOverlay(t, () => ({
       width: settings.get_int(SettingsKey.BORDER_WIDTH),
       radius: settings.get_int(SettingsKey.BORDER_RADIUS),
-      color: settings.get_string(SettingsKey.BORDER_COLOR),
+      color:
+        (settings.get_boolean(SettingsKey.BORDER_COLOR_FROM_WALLPAPER)
+          ? currentMonitorWallpaperColor()
+          : null) ?? settings.get_string(SettingsKey.BORDER_COLOR),
     }));
 
     const providers = createSearchProviders({

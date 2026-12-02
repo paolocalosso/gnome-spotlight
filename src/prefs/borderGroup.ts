@@ -34,6 +34,18 @@ export class BorderGroup {
     colorRow.add_suffix(this.resetButton);
     colorRow.add_suffix(this.colorButton);
     colorRow.activatable_widget = this.colorButton;
+
+    const wallpaperRow = new Adw.SwitchRow({
+      title: _("Color from the wallpaper"),
+      subtitle: _("Accent color of the Hypr Paper wallpaper on the panel's monitor"),
+    });
+    settings.bind(
+      SettingsKey.BORDER_COLOR_FROM_WALLPAPER,
+      wallpaperRow,
+      "active",
+      Gio.SettingsBindFlags.DEFAULT,
+    );
+    this.group.add(wallpaperRow);
     this.group.add(colorRow);
 
     this.colorButton.connect("notify::rgba", () => this.storeColor());

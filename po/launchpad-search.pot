@@ -3,6 +3,9 @@ msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
+msgid "Accent color of the Hypr Paper wallpaper on the panel's monitor"
+msgstr ""
+
 msgid "Add"
 msgstr ""
 
@@ -34,6 +37,9 @@ msgid "Cancel"
 msgstr ""
 
 msgid "Change"
+msgstr ""
+
+msgid "Color from the wallpaper"
 msgstr ""
 
 msgid "Command"

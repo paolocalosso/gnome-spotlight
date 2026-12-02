@@ -39,6 +39,9 @@ msgstr "Abbrechen"
 msgid "Change"
 msgstr "Ändern"
 
+msgid "Color from the wallpaper"
+msgstr "Farbe aus dem Hintergrundbild"
+
 msgid "Command"
 msgstr "Befehl"
 
@@ -115,6 +118,9 @@ msgstr "Adresse für die Websuche (%s wird durch den Suchbegriff ersetzt)"
 
 msgid "Window"
 msgstr "Fenster"
+
+msgid "Accent color of the Hypr Paper wallpaper on the panel's monitor"
+msgstr "Akzentfarbe des Hypr-Paper-Hintergrunds auf dem Bildschirm des Panels"
 
 msgid "Add"
 msgstr "Hinzufügen"

@@ -38,6 +38,9 @@ msgstr "Cancelar"
 msgid "Change"
 msgstr "Alterar"
 
+msgid "Color from the wallpaper"
+msgstr "Cor do papel de parede"
+
 msgid "Command"
 msgstr "Comando"
 
@@ -112,6 +115,9 @@ msgstr "Endereço da busca na web (%s é o texto buscado)"
 
 msgid "Window"
 msgstr "Janela"
+
+msgid "Accent color of the Hypr Paper wallpaper on the panel's monitor"
+msgstr "Cor de destaque do papel de parede do Hypr Paper no monitor do painel"
 
 msgid "Add"
 msgstr "Adicionar"
